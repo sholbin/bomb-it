@@ -1,9 +1,9 @@
 # Bomb-It
 
-Ein 3D-Spiel im Browser: Vier Nachbarn sprengen sich mit Popcorn-Bomben durch ein Labyrinth im Maisfeld. Wer als Letzter steht, bekommt das Feld. Es gibt zwei Modi: Klassisch und Rumble, mit eigener Fähigkeit für jede Figur, einem Goldenen Maiskolben in der Mitte und Portalen.
+Ein 3D-Spiel im Browser: Vier Nachbarn sprengen sich mit Popcorn-Bomben durch ein Labyrinth im Maisfeld oder mit Bovisten durch den alten Wald. Wer als Letzter steht, gewinnt. Es gibt zwei Modi: Klassisch und Rumble, mit eigener Fähigkeit für jede Figur, einem Goldenen Maiskolben in der Mitte und Portalen.
 
 Spielen: https://sholbin.github.io/bomb-it/
 
-Allein gegen den Computer oder mit bis zu drei Freunden: Lobby eröffnen, Link oder Code verschicken, losspielen. Läuft am Computer und im Querformat auf dem Smartphone.
+Allein gegen den Computer oder mit bis zu drei Freunden: Lobby eröffnen, Link oder Code verschicken, losspielen. Läuft am Computer, auch ganz ohne Maus, und im Querformat auf dem Smartphone.
 
-Hier liegt nur das fertige Spiel in einer einzigen Datei. Die 3D-Darstellung nutzt [Three.js](https://threejs.org), die Figuren entpackt [meshoptimizer](https://github.com/zeux/meshoptimizer). Die Lizenztexte liegen daneben. Die Nachrichten zwischen den Spielern reicht ein kleiner Treffpunkt bei Cloudflare weiter, er hebt nichts davon auf.
+Hier liegt nur das fertige Spiel: eine einzige Datei, dazu im Ordner `wald` die Bilder und Modelle des Waldes, die erst geladen werden, wenn man ihn wählt. Die 3D-Darstellung nutzt [Three.js](https://threejs.org), die Figuren entpackt [meshoptimizer](https://github.com/zeux/meshoptimizer). Die Schriften heißen Ranchers und Overlock, die Lizenztexte liegen daneben. Die Oberflächen im Wald beruhen auf freien Fotos (CC0) von [Poly Haven](https://polyhaven.com). Die Nachrichten zwischen den Spielern reicht ein kleiner Treffpunkt bei Cloudflare weiter, er hebt nichts davon auf.
