@@ -1,0 +1,17 @@
+{
+  "name": "Bomb-It",
+  "short_name": "Bomb-It",
+  "description": "Vier Nachbarn, ein Maisfeld, jede Menge Popcorn.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#1c1006",
+  "theme_color": "#1c1006",
+  "icons": [
+    { "src": "symbol-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "symbol-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "symbol-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
