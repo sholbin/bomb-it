@@ -1,6 +1,6 @@
 # Bomb-It
 
-Ein 3D-Spiel im Browser: Vier Nachbarn sprengen sich mit Popcorn-Bomben durch ein Labyrinth im Maisfeld oder mit Bovisten durch den alten Wald. Wer als Letzter steht, gewinnt. Es gibt zwei Modi: Klassisch und Rumble, mit eigener Fähigkeit für jede Figur, einem Goldenen Maiskolben in der Mitte und Portalen.
+Ein 3D-Spiel im Browser: Vier Nachbarn sprengen sich mit Popcorn-Bomben durch ein Labyrinth im Maisfeld oder mit Bovisten durch den alten Wald. Wer als Letzter steht, gewinnt. Es gibt zwei Modi: Klassisch und Rumble, mit knappem Bombenvorrat, eigener Fähigkeit für jede Figur, Portalen und einem Goldenen Maiskolben, der einen Mähdrescher zum Mitfahren ruft, im Wald einen Hirsch.
 
 Spielen: https://sholbin.github.io/bomb-it/
 
