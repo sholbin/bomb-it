@@ -1,6 +1,6 @@
 # Bomb-It
 
-Ein 3D-Spiel im Browser: Vier Nachbarn sprengen sich mit Popcorn-Bomben durch ein Labyrinth im Maisfeld oder mit Bovisten durch den alten Wald. Es gibt zwei Modi. Klassisch gewinnt, wer als Letzter steht. Im Rumble zählen zwei Minuten lang die Treffer: Wer erwischt wird, ist gleich wieder da, und wer vorn liegt, trägt die Erntekrone. Dazu kommen ein knapper Bombenvorrat, eine eigene Fähigkeit für jede Figur, Portale, eine Krähe mit Beute und ein Goldener Maiskolben, der einen Mähdrescher zum Mitfahren ruft, im Wald einen Hirsch.
+Ein 3D-Spiel im Browser: Vier Nachbarn sprengen sich mit Popcorn-Bomben durch ein Labyrinth im Maisfeld oder mit Bovisten durch den alten Wald. Es gibt zwei Modi. Klassisch gewinnt, wer als Letzter steht. Im Rumble zählen zwei Minuten lang die Treffer und die Körner, die man bis dahin gesammelt hat: Wer erwischt wird, ist gleich wieder da, und wer vorn liegt, trägt die Erntekrone. Dazu kommen ein knapper Bombenvorrat, eine eigene Fähigkeit für jede Figur, Portale, eine Krähe mit Beute und ein Goldener Maiskolben, der einen Mähdrescher zum Mitfahren ruft, im Wald einen Hirsch.
 
 Spielen: https://sholbin.github.io/bomb-it/
 
