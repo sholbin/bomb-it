@@ -1,8 +1,8 @@
 {
   "name": "Bomb-It",
   "short_name": "Bomb-It",
-  "description": "Vier Nachbarn, ein Maisfeld, jede Menge Popcorn.",
-  "lang": "de",
+  "description": "Four neighbors, one cornfield, tons of popcorn.",
+  "lang": "en",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
